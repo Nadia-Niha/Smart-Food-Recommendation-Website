@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FoodMood — Smart Food Ordering</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🍽️ FoodMood</h1>
+    <p>Select your mood and order food online!</p>
+
+    <select id="mood">
+      <option value="">-- Choose your mood --</option>
+      <option value="lazy">😴 Lazy & Hungry</option>
+      <option value="study">📚 Study Mood</option>
+      <option value="date">💖 Date Mood</option>
+      <option value="party">🎉 Party Mood</option>
+    </select>
+
+    <button onclick="showFood()">Show Food</button>
+ 
+
+    <div id="result" class="cards"></div>
+
+    <div id="cart" class="cart">
+      <h2>🛒 Your Cart</h2>
+      <ul id="cart-items"></ul>
+      <p id="total-price">Total: $0</p>
+      <button id="checkout" onclick="checkout()">Checkout</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+ 
+</body>
+</html>
